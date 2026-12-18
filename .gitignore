@@ -1,0 +1,22 @@
+# ESP-IDF build output and generated config
+build/
+sdkconfig
+sdkconfig.old
+
+# Component Manager downloads (dependencies.lock stays tracked)
+managed_components/
+
+# Clangd / IDE caches
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS / editors
+.DS_Store
+*.swp
+*~
+.idea/
